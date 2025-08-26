@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Returns & Orders - WorldCart</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    }
+
+    .container {
+      display: flex;
+      width: 90%;
+      max-width: 950px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      border-radius: 16px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+      overflow: hidden;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Left Side */
+    .left {
+      flex: 1;
+      background: url('https://images.unsplash.com/photo-1587049352847-2f5a92db5e1c?auto=format&fit=crop&w=800&q=80') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 0 3px 8px rgba(0,0,0,0.5);
+      padding: 30px;
+    }
+    .left h1 {
+      font-size: 34px;
+      max-width: 260px;
+      line-height: 1.3;
+    }
+
+    /* Right Form */
+    .right {
+      flex: 1.2;
+      background: rgba(255,255,255,0.95);
+      padding: 40px;
+    }
+
+    .right h2 {
+      margin-bottom: 15px;
+      font-size: 28px;
+      color: #333;
+      text-align: center;
+    }
+    .right p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .input-group {
+      margin-bottom: 18px;
+    }
+    .input-group label {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 6px;
+      color: #444;
+    }
+    .input-group input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      transition: 0.3s;
+    }
+    .input-group input:focus {
+      border-color: #66a6ff;
+      box-shadow: 0 0 8px rgba(102,166,255,0.4);
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(135deg, #66a6ff, #89f7fe);
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 15px;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: linear-gradient(135deg, #89f7fe, #66a6ff);
+      transform: scale(1.03);
+      box-shadow: 0 6px 16px rgba(102,166,255,0.4);
+    }
+
+    .orders-list {
+      margin-top: 30px;
+    }
+    .order-card {
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 15px;
+      transition: 0.3s;
+    }
+    .order-card:hover {
+      background: #f0f8ff;
+      transform: scale(1.02);
+    }
+    .order-card h4 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: #333;
+    }
+    .order-card p {
+      font-size: 13px;
+      color: #555;
+      margin: 4px 0;
+    }
+    .order-card .btn-small {
+      margin-top: 10px;
+      display: inline-block;
+      padding: 6px 12px;
+      font-size: 13px;
+      background: #66a6ff;
+      color: white;
+      border-radius: 4px;
+      text-decoration: none;
+    }
+    .order-card .btn-small:hover {
+      background: #3d8bff;
+    }
+
+    @media(max-width: 768px) {
+      .container {
+        flex-direction: column;
+        width: 95%;
+      }
+      .left {
+        min-height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Left Banner -->
+    <div class="left">
+      <h1>Track Your Orders & Manage Returns 📦</h1>
+    </div>
+
+    <!-- Right Section -->
+    <div class="right">
+      <h2>Returns & Orders</h2>
+      <p>Enter your order details to track, return, or manage your purchases.</p>
+      
+      <form>
+        <div class="input-group">
+          <label for="orderid">Order ID</label>
+          <input type="text" id="orderid" placeholder="Enter your Order ID" required>
+        </div>
+        <div class="input-group">
+          <label for="email">Email / Phone</label>
+          <input type="text" id="email" placeholder="Enter your Email or Phone" required>
+        </div>
+        <button type="submit">Track Order</button>
+      </form>
+
+      <div class="orders-list">
+        <h3>Your Recent Orders</h3>
+        <div class="order-card">
+          <h4>Order #12345</h4>
+          <p>Delivered on: Aug 12, 2025</p>
+          <p>Status: ✅ Delivered</p>
+          <a href="#" class="btn-small">Return / Replace</a>
+        </div>
+        <div class="order-card">
+          <h4>Order #12346</h4>
+          <p>Shipped on: Aug 15, 2025</p>
+          <p>Status: 🚚 In Transit</p>
+          <a href="#" class="btn-small">Track Package</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

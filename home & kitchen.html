@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home & kitchen</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">World<span>Cart</span></div>
+      <div class="delivery">
+        <span class="muted">Deliver to</span>
+        <strong>India</strong>
+      </div>
+      <form class="search" role="search" aria-label="site" onsubmit="return false">
+        <label for="cat" class="sr">Category</label>
+        <select id="cat" aria-label="Category">
+          <option selected>All</option>
+          <option>Electronics</option>
+          <option>Fashion</option>
+          <option>Home</option>
+          <option>Beauty</option>
+        </select>
+        <label for="q" class="sr">Search</label>
+        <input id="q" type="search" placeholder="Search Iteams" />
+        <button aria-label="Search">🔍</button>
+      </form>
+      <div class="account">
+        <a href="sign in.html">login</a>
+      </div>
+      <div class="returns">
+        <a href="returns.html">returns & order</a>
+      </div>
+      <div class="cart">
+        <a href="cart.html">🛒cart</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Secondary nav -->
+  <!-- <header class="header">
+    <nav class="nav">
+      <a style="color:cornflowerblue;" href="all.html">All</a>
+      <a href="https://www.mxplayer.in/?utm_source=perf_g&utm_medium=web&utm_campaign=Sem_brand_21732594131|165059303182|mx%20player&gad_source=1&gad_campaignid=21732594131&gbraid=0AAAAACj0yj8bhedNE3ObcD_n4y7HnEack&gclid=Cj0KCQjwzaXFBhDlARIsAFPv-u9GFreQ1WFiZBarreRlBd6NckPKkwpYCg2P89EJFuhb_IeIjvcm7S8aAkTPEALw_wcB">Mx Player</a>
+      <a href="Bestsellers.html">Best Sellers</a>
+      <a href="mobile.html">Mobiles</a>
+      <a href="today deals.html">Today Deals</a>
+      <a href="Electronics.html">Electronics</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="home & kitchen.html">Home & Kitchen</a>
+      <a href="customer service.html">Customer</a>
+    </nav>
+  </header>-->
+
+  <header class="header">
+  <nav class="nav">
+    <!-- Hidden checkbox + label = hamburger -->
+    <input type="checkbox" id="menu-toggle" class="nav-toggle" />
+    <label for="menu-toggle" class="menu-icon" aria-label="Open Menu">☰</label>
+
+    <!-- Links container must be a sibling of #menu-toggle -->
+    <div class="menu">
+      <a style="color:cornflowerblue;" href="all.html">All</a>
+      <a href="https://www.mxplayer.in/">Mx Player</a>
+      <a href="Bestsellers.html">Best Sellers</a>
+      <a href="mobile.html">Mobiles</a>
+      <a href="today deals.html">Today Deals</a>
+      <a href="Electronics.html">Electronics</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="home & kitchen.html">Home & Kitchen</a>
+      <a href="customer service.html">Customer</a>
+    </div>
+  </nav>
+</header>
+
+
+    <h2 style="padding:16px;">Home & Kitchen</h2>
+<div class="grid">
+
+  <!-- Item 1 -->
+  <div class="card">
+    <div class="img">
+      <img src="Ember Non-Stick Ceramic Cookware Set.jpg" alt="Cookware Set">
+    </div>
+    <h3>Ember Non-Stick Ceramic Cookware Set</h3>
+    <div class="price">
+      <span class="now">₹1,499</span>
+      <span class="was">₹2,499</span>
+    </div>
+    <span class="badge">40% off Deal</span>
+    <div class="stars">★★★★☆</div>
+    <div class="ship">FREE Delivery</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+  <!-- Item 2 -->
+  <div class="card">
+    <div class="img">
+      <img src="Atomberg Zenova Mixer Grinder .webp" alt="Mixer Grinder">
+    </div>
+    <h3><br>Atomberg Zenova Mixer Grinder</h3>
+    <div class="price">
+      <span class="now">₹2,999</span>
+      <span class="was">₹4,500</span>
+    </div>
+    <span class="badge">33% off Deal</span>
+    <div class="stars">★★★★★</div>
+    <div class="ship">FREE Delivery</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+  <!-- Item 3 -->
+  <div class="card">
+    <div class="img">
+      <img src="Classic Essentials Stainless Steel Dinner Set.jpg" alt="Dinner Set">
+    </div>
+    <h3>Classic Essentials Stainless Steel Dinner Set</h3>
+    <div class="price">
+      <span class="now">₹1,199</span>
+      <span class="was">₹1,999</span>
+    </div>
+    <span class="badge">40% off Deal</span>
+    <div class="stars">★★★★☆</div>
+    <div class="ship">FREE Delivery over ₹499</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+  <!-- Item 4 -->
+  <div class="card">
+    <div class="img">
+      <img src="Eureka Forbes Quick Clean DX Vacuum Cleaner.jpg" alt="Vacuum Cleaner">
+    </div>
+    <h3>Eureka Forbes Quick Clean DX Vacuum Cleaner</h3>
+    <div class="price">
+      <span class="now">₹4,499</span>
+      <span class="was">₹6,999</span>
+    </div>
+    <span class="badge">36% off Deal</span>
+    <div class="stars">★★★★☆</div>
+    <div class="ship">FREE Delivery</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+</div>
+
+<h2 style="padding:16px;">Style Your Bedroom</h2>
+<div class="grid">
+
+  <!-- Item 1 -->
+  <div class="card">
+    <div class="img">
+      <img src="Raymond Home 160 TC 100% Cotton Camphor Collection Floral Whimsy Design Super Double King Size Bedsheet with 2 Pillow Cover Set.jpg" alt="Bedsheet Set">
+    </div>
+    <h3>Raymond Home 160 TC 100% Cotton Camphor Collection Floral Whimsy Design Super Double King Size Bedsheet with 2 Pillow Cover Set</h3>
+    <div class="price">
+      <span class="now">₹1,299</span>
+      <span class="was">₹2,499</span>
+    </div>
+    <span class="badge">48% off Deal</span>
+    <div class="stars">★★★★☆</div>
+    <div class="ship">FREE Delivery by Amazon</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+  <!-- Item 2 -->
+  <div class="card">
+    <div class="img">
+      <img src="bien LIVING Extra Soft Microfiber Filled Plush Pillow, Down Alternative Hypoallergenic Pillow, 17 x 27 Inches, White (Pack of 2).jpg" alt="Pillow Set">
+    </div>
+    <h3>bien LIVING Extra Soft Microfiber Filled Plush Pillow, Down Alternative Hypoallergenic Pillow, 17 x 27 Inches, White (Pack of 2)</h3>
+    <div class="price">
+      <span class="now">₹699</span>
+      <span class="was">₹1,199</span>
+    </div>
+    <span class="badge">42% off Deal</span>
+    <div class="stars">★★★☆☆</div>
+    <div class="ship">FREE Delivery over ₹499</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+  <!-- Item 3 -->
+  <div class="card">
+    <div class="img">
+      <img src="Decor & More Modern Ceramic Base Bedside LED Table Lamp | Table Lamps for Home Decoration and Bedroom Decor with On:Off Button.jpg" alt="Bedside Lamp">
+    </div>
+    <h3>Decor & More Modern Ceramic Base Bedside LED Table Lamp | Table Lamps for Home Decoration and Bedroom Decor with On/Off Button</h3>
+    <div class="price">
+      <span class="now">₹1,499</span>
+      <span class="was">₹2,499</span>
+    </div>
+    <span class="badge">40% off Deal</span>
+    <div class="stars">★★★★★</div>
+    <div class="ship">FREE Delivery</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+  <!-- Item 4 -->
+  <div class="card">
+    <div class="img">
+      <img src="Amazon Basics Multi-Purpose Organizer | Modular Storage Box for Clothes, Kitchen, Bedroom & Living Room.jpg" alt="Wardrobe Organizer">
+    </div>
+    <h3>Amazon Basics Multi-Purpose Organizer | Modular Storage Box for Clothes, Kitchen, Bedroom & Living Room</h3>
+    <div class="price">
+      <span class="now">₹1,799</span>
+      <span class="was">₹3,499</span>
+    </div>
+    <span class="badge">49% off Deal</span>
+    <div class="stars">★★★★☆</div>
+    <div class="ship">FREE Delivery by Amazon</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+</div>
+
+<h2 style="padding:16px;">Shop for Bathroom</h2>
+<div class="grid">
+
+  <!-- Item 1 -->
+  <div class="card">
+    <div class="img">
+      <img src="HEELIUM Bamboo Bath Towel.jpg" alt="Bath Towel Set">
+    </div>
+    <h3><br>HEELIUM Bamboo Bath Towel</h3>
+    <div class="price">
+      <span class="now">₹899</span>
+      <span class="was">₹1,699</span>
+    </div>
+    <span class="badge">47% off Deal</span>
+    <div class="stars">★★★★☆</div>
+    <div class="ship">FREE Delivery by Amazon</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+  <!-- Item 2 -->
+  <div class="card">
+    <div class="img">
+      <img src="Encasa XO Polyester Solid Blackout Shower Curtain Waterproof.jpg" alt="Shower Curtain">
+    </div>
+    <h3>Encasa XO Polyester Solid Blackout Shower Curtain Waterproof</h3>
+    <div class="price">
+      <span class="now">₹499</span>
+      <span class="was">₹899</span>
+    </div>
+    <span class="badge">44% off Deal</span>
+    <div class="stars">★★★☆☆</div>
+    <div class="ship">FREE Delivery over ₹499</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+  <!-- Item 3 -->
+  <div class="card">
+    <div class="img">
+      <img src="InstaCuppa Automatic Touchless Soap Dispenser.jpg" alt="Soap Dispenser">
+    </div>
+    <h3>InstaCuppa Automatic Touchless Soap Dispenser</h3>
+    <div class="price">
+      <span class="now">₹1,299</span>
+      <span class="was">₹2,199</span>
+    </div>
+    <span class="badge">41% off Deal</span>
+    <div class="stars">★★★★★</div>
+    <div class="ship">FREE Delivery</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+  <!-- Item 4 -->
+  <div class="card">
+    <div class="img">
+      <img src="MorivaHomes Multipurpose Self-Adhesive Aluminium Bathroom Wall Mounted Storage.jpg" alt="Bathroom Shelf">
+    </div>
+    <h3>MorivaHomes Multipurpose Bathroom Wall Mounted Storage</h3>
+    <div class="price">
+      <span class="now">₹749</span>
+      <span class="was">₹1,499</span>
+    </div>
+    <span class="badge">50% off Deal</span>
+    <div class="stars">★★★★☆</div>
+    <div class="ship">FREE Delivery by Amazon</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+</div>
+
+<h2 style="padding:16px;">Stay Sporty & Healthy</h2>
+<div class="grid">
+
+  <!-- Item 1 -->
+  <div class="card">
+    <div class="img">
+      <img src="Boldfit Body Alignment Yoga Mat for Women and Men.jpg" alt="Yoga Mat">
+    </div>
+    <h3>Boldfit Body Alignment Yoga Mat for Women and Men</h3>
+    <div class="price">
+      <span class="now">₹899</span>
+      <span class="was">₹1,499</span>
+    </div>
+    <span class="badge">40% off Deal</span>
+    <div class="stars">★★★★☆</div>
+    <div class="ship">FREE Delivery by Amazon</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+  <!-- Item 2 -->
+  <div class="card">
+    <div class="img">
+      <img src="Kore DM-10KG-COMBO16 Home gym & Fitness Kit .jpg" alt="Dumbbell Set">
+    </div>
+    <h3><br><br>Kore DM-10KG-COMBO16 Home gym & Fitness Kit</h3>
+    <div class="price">
+      <span class="now">₹1,599</span>
+      <span class="was">₹2,499</span>
+    </div>
+    <span class="badge">36% off Deal</span>
+    <div class="stars">★★★★★</div>
+    <div class="ship">FREE Delivery</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+  <!-- Item 3 -->
+  <div class="card">
+    <div class="img">
+      <img src="Noise ColorFit Ultra 3 Bluetooth Calling Smart Watch.jpg" alt="Smartwatch">
+    </div>
+    <h3>Noise ColorFit Ultra 3 Smart Watch</h3>
+    <div class="price">
+      <span class="now">₹2,799</span>
+      <span class="was">₹4,999</span>
+    </div>
+    <span class="badge">44% off Deal</span>
+    <div class="stars">★★★★☆</div>
+    <div class="ship">FREE Delivery</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+  <!-- Item 4 -->
+  <div class="card">
+    <div class="img">
+      <img src="Optimum Nutrition (ON) Gold Standard 100% Whey Protein Powder.jpg" alt="Protein Powder">
+    </div>
+    <h3>Optimum Nutrition (ON) 100% Whey Protein Powder</h3>
+    <div class="price">
+      <span class="now">₹2,299</span>
+      <span class="was">₹3,499</span>
+    </div>
+    <span class="badge">34% off Deal</span>
+    <div class="stars">★★★★★</div>
+    <div class="ship">FREE Delivery</div>
+    <div class="cta">
+      <button class="btn">Add to Cart</button>
+      <button class="btn outline">Buy Now</button>
+    </div>
+  </div>
+
+</div>
+
+
+
+
+</body>
+</html>

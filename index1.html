@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amazon — Home</title>
+  <link rel="stylesheet" href="style1.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">World<span>Cart</span></div>
+      <div class="delivery">
+        <span class="muted">Deliver to</span>
+        <strong>India</strong>
+      </div>
+      <form class="search" role="search" aria-label="site" onsubmit="return false">
+        <label for="cat" class="sr">Category</label>
+        <select id="cat" aria-label="Category">
+          <option selected>All</option>
+          <option>Electronics</option>
+          <option>Fashion</option>
+          <option>Home</option>
+          <option>Beauty</option>
+        </select>
+        <label for="q" class="sr">Search</label>
+        <input id="q" type="search" placeholder="Search Iteams" />
+        <button aria-label="Search">🔍</button>
+      </form>
+      <div class="account">
+        <a href="sign in.html">login</a>
+      </div>
+      <div class="returns">
+        <a href="returns.html">returns & order</a>
+      </div>
+      <div class="cart">
+        <a href="cart.html">🛒cart</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Secondary nav -->
+  <!-- <header class="header">
+    <nav class="nav">
+      <a style="color:cornflowerblue;" href="all.html">All</a>
+      <a href="https://www.mxplayer.in/?utm_source=perf_g&utm_medium=web&utm_campaign=Sem_brand_21732594131|165059303182|mx%20player&gad_source=1&gad_campaignid=21732594131&gbraid=0AAAAACj0yj8bhedNE3ObcD_n4y7HnEack&gclid=Cj0KCQjwzaXFBhDlARIsAFPv-u9GFreQ1WFiZBarreRlBd6NckPKkwpYCg2P89EJFuhb_IeIjvcm7S8aAkTPEALw_wcB">Mx Player</a>
+      <a href="Bestsellers.html">Best Sellers</a>
+      <a href="mobile.html">Mobiles</a>
+      <a href="today deals.html">Today Deals</a>
+      <a href="Electronics.html">Electronics</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="home & kitchen.html">Home & Kitchen</a>
+      <a href="customer service.html">Customer</a>
+    </nav>
+  </header>-->
+
+  <!-- Secondary nav -->
+<header class="header">
+  <nav class="nav">
+    <!-- Hidden checkbox + label = hamburger -->
+    <input type="checkbox" id="menu-toggle" class="nav-toggle" />
+    <label for="menu-toggle" class="menu-icon" aria-label="Open Menu">☰</label>
+
+    <!-- Links container must be a sibling of #menu-toggle -->
+    <div class="menu">
+      <a style="color:cornflowerblue;" href="all.html">All</a>
+      <a href="https://www.mxplayer.in/">Mx Player</a>
+      <a href="Bestsellers.html">Best Sellers</a>
+      <a href="mobile.html">Mobiles</a>
+      <a href="today deals.html">Today Deals</a>
+      <a href="Electronics.html">Electronics</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="home & kitchen.html">Home & Kitchen</a>
+      <a href="customer service.html">Customer</a>
+    </div>
+  </nav>
+</header>
+
+
+  <section class="slider">
+    <div class="slides">
+      <div class="slide"><img src="banner1 (1).jpg" alt="Banner 1"></div>
+      <div class="slide"><img src="banner2.jpg" alt="Banner 2"></div>
+      <div class="slide"><img src="banner3.jpg" alt="Banner 3"></div>
+      <div class="slide"><img src="banner4.jpg" alt="Banner 4"></div>
+      <div class="slide"><img src="banner5 (2).jpg" alt="Banner 5"></div>
+    </div>
+  </section>
+  
+  <!-- Hero -->
+  <!-- <main class="hero"> 
+    <section class="hero-banner" aria-label="Promotional banner">
+      <div class="copy">
+        <strong>Welcome to ShopClone.</strong>
+        <div>Browse deals, discover categories, and build your cart — UI only, no JS needed.</div>
+      </div>
+    </section>-->
+
+    <!-- Product Grid -->
+    <section aria-labelledby="grid-title">
+      <h2 id="grid-title" class="sr">Featured products</h2>
+      <div class="grid">
+
+        <!-- Example Card -->
+        <article class="card">
+          <h3>boAt Rockerz 450 wireless headphone</h3>
+          <div class="img">
+            <img src="wireless headphone.jpg" alt="Wireless headphones" />
+          </div>
+          <div class="stars">★★★★★ <span class="muted">(1,284)</span></div>
+          <div class="price"><span class="now">₹2,999</span> <span class="was">₹4,999</span></div>
+          <span class="badge">Deal of the day</span>
+          <div class="ship">FREE delivery by Tomorrow</div>
+          <div class="cta">
+            <button class="btn">Add to Cart</button>
+            <button class="btn outline">Buy Now</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>LEAF BASS PRO WIRELESS HEADPHONES-AQUA GREY</h3>
+          <div class="img">
+            <img src="wireless headphone1.jpg" alt="Wireless headphones" />
+          </div>
+          <div class="stars">★★★★★ <span class="muted">(1,200)</span></div>
+          <div class="price"><span class="now">₹3,999</span> <span class="was">₹4,999</span></div>
+          <span class="badge">Deal of the day</span>
+          <div class="ship">FREE delivery by Tomorrow</div>
+          <div class="cta">
+            <button class="btn">Add to Cart</button>
+            <button class="btn outline">Buy Now</button>
+          </div>
+        </article>
+
+        <article class="card">
+      <h3><br>Lava Storm Play 5G</h3>
+      <div class="img">
+        <img src="Lava Storm Play 5G.jpg" alt="Lava Storm Play 5G" />
+      </div>
+      <div class="stars">★★★★☆ <span class="muted">(341)</span></div>
+      <div class="price"><span class="now">₹9,999</span></div>
+      <span class="badge">Limited Stock</span>
+      <div class="ship">Delivery in 2 Days</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3><br>Nebelr Car Air Purifier</h3>
+      <div class="img">
+        <img src="Nebelr Car Air Purifier.jpg" alt="Nebelr Car Air Purifier" />
+      </div>
+      <div class="stars">★★★★☆ <span class="muted">(942)</span></div>
+      <div class="price"><span class="now">₹3,999</span></div>
+      <span class="badge">Limited Stock</span>
+      <div class="ship">Delivery in 2 Days</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>YELONA Heavy Quality Oil Pump</h3>
+      <div class="img">
+        <img src="YELONA Heavy Quality Nitrile Rubber Manual Hand Oil Pump.jpg" alt="YELONA Heavy Quality Nitrile Rubber Manual Hand Oil Pump" />
+      </div>
+      <div class="stars">★★★★☆ <span class="muted">(402)</span></div>
+      <div class="price"><span class="now">₹299</span></div>
+      <span class="badge">Limited Stock</span>
+      <div class="ship">Delivery in 2 Days</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>Hero Hf Deluxe 24 BS6 Bike</h3>
+      <div class="img">
+        <img src="Hero Hf Deluxe 24 BS6 Bike.jpg" alt="Hero Hf Deluxe 24 BS6 Bike" />
+      </div>
+      <div class="stars">★★★★☆ <span class="muted">(402)</span></div>
+      <div class="price"><span class="now">₹66,850</span></div>
+      <span class="badge">Limited Stock</span>
+      <div class="ship">Delivery in 2 Days</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>Bajaj Pulsar N 160 Ug Motorcycle</h3>
+      <div class="img">
+        <img src="Bajaj Pulsar N 160 Ug Motorcycle.jpg" alt="Bajaj Pulsar N 160 Ug Motorcycle" />
+      </div>
+      <div class="stars">★★★★☆ <span class="muted">(17)</span></div>
+      <div class="price"><span class="now">₹1,37,952</span></div>
+      <span class="badge">Limited Stock</span>
+      <div class="ship">Delivery in 2 Days</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>VIDA V2 Pro Electric Scooter</h3>
+      <div class="img">
+        <img src="VIDA V2 Pro Electric Scooter.jpg" alt="VIDA V2 Pro Electric Scooter" />
+      </div>
+      <div class="stars">★★★★☆ <span class="muted">(676)</span></div>
+      <div class="price"><span class="now">₹1,39,950</span></div>
+      <span class="badge">Limited Stock</span>
+      <div class="ship">Delivery in 2 Days</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+
+        <!-- Duplicate more <article class="card"> for more products -->
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="foot-top">
+      <div class="foot-inner">
+        <div class="foot-col">
+          <h4>Get to Know Us</h4>
+          <a href="#">About ShopClone</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="foot-col">
+          <h4>Connect with Us</h4>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">Instagram</a>
+        </div>
+        <div class="foot-col">
+          <h4>Make Money with Us</h4>
+          <a href="#">Sell on ShopClone</a>
+          <a href="#">Advertise</a>
+          <a href="#">Affiliate Program</a>
+        </div>
+        <div class="foot-col">
+          <h4>Let Us Help You</h4>
+          <a href="#">Your Account</a>
+          <a href="#">Returns Centre</a>
+          <a href="#">Help</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2025 ShopClone — Demo UI inspired by e-commerce layouts.</div>
+  </footer>
+  
+</body>
+</html>

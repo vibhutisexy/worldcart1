@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #131921;
+  color: #fff;
+}
+
+/* Header */
+.header {
+  background: black;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  ;
+}
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+.logo span {
+  color: #00aaff;
+}
+.nav a {
+  color: #fff;
+  margin-left: 16px;
+  text-decoration: none;
+  font-size: 18px;
+}
+.nav a:hover {
+  color: #00aaff;
+}
+
+/* Hero Section */
+.hero {
+  background: url("https://via.placeholder.com/1200x400") no-repeat center/cover;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 30px;
+}
+.hero-text {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 6px;
+}
+.hero-text h1 {
+  font-size: 28px;
+}
+.hero-text p {
+  margin: 10px 0;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #00aaff;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 4px;
+}
+.btn:hover {
+  background: #0088cc;
+}
+
+/* Content */
+.content {
+  padding: 30px 20px;
+}
+.content h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+.card {
+  background: #1c1c1c;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+.card img {
+  width: 100%;
+  border-radius: 4px;
+}
+.card p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+.footer {
+  background: #131921;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  color: #aaa;
+}
+//
+
+.movie-detail {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #fff;
+  margin: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.movie-detail .poster {
+  width: 500px;
+  border-radius: 8px;
+}
+
+.movie-detail .info {
+  flex: 1;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: cornflowerblue;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.back-btn:hover {
+  background: royalblue;
+}
+

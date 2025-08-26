@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Details</title>
+  <link rel="stylesheet" href="mxplayer.css">
+</head>
+<body>
+  <div class="movie-detail">
+    <img id="poster" src="" alt="Movie Poster" class="poster">
+    <div class="info">
+      <h2 id="title"></h2>
+      <p id="cast"></p>
+      <p id="genre"></p>
+      <p id="desc"></p>
+
+      <h3>Trailer</h3>
+      <iframe id="trailer" width="1435" height="500" 
+        src="" frameborder="0" allowfullscreen>
+      </iframe>
+
+      <br><br>
+      <a href="movies.html" class="back-btn">⬅ Back to Home</a>
+    </div>
+  </div>
+
+  <script>
+    const movies = {
+      "gutar": {
+        title: "Guter Gu",
+        cast: "Vishesh Bansal, Ashlesha Thakur, Tushar Shahi",
+        genre: "Drama, Romance",
+        desc: "Ritu and Anuj as they navigate through their newly budding romance.",
+        poster: "guter gu.jpg",
+        trailer: "gutar.mp4",
+      },
+      "first": {
+        title: "First Copy",
+        cast: "Munawar Faruqui, Krystle D'Souza, Ashi Singh",
+        genre: "Thriller",
+        desc: "In 1990s Mumbai, a struggling young man joins a film production company but turns to video piracy after facing workplace humiliation. As his illegal empire grows, a determined cop closes in on the operation.",
+        poster: "first.jpg",
+        trailer: "first.mp4",
+      },
+      "mitti": {
+        title: "Mitti - Ek Nayi Pehchaan",
+        cast: "Shruti Sharma, Alka Amin, Diksha Juneja",
+        genre: "Drama",
+        desc: "A successful corporate executive finds himself torn between his urban life and rural roots, as past family bonds and a new connection with a District Collector reshape his path.",
+        poster: "first.jpg",
+        trailer: "mitti.mp4",
+      },
+      "lafangey": {
+        title: "Lafangey",
+        cast: "Harsh Beniwal, Gagan Arora, Anud Singh Dhaka",
+        genre: "Drama",
+        desc: "Three childhood friends Chaitanya, Rohan, and Kamlesh embark on individual journeys, navigating the complexities of adulthood while cherishing their enduring friendship and personal growth.",
+        poster: "lafange.jpg",
+        trailer: "lafangey.mp4",
+      },
+      "heart-beats": {
+        title: "heart-beats",
+        cast: "Akshay Bhagat, Shivangi Joshi, Tasneem Khan, Harsh Beniwal",
+        genre: "Drama, Romance",
+        desc: "Heartbeats is a hospital drama that follows Akshat as he pursues his dream of becoming a neurosurgeon while navigating a budding romance with Sanjh, a nepo kid from a family of doctors.",
+        poster: "heartbeats.webp",
+        trailer: "heartbeats.mp4",
+      },
+      "sister-hood": {
+        title: "sisterhood",
+        cast: "Nidhi Bhanushali, Bhagyashree Limaye, Anvesha Vij",
+        genre: "comedy",
+        desc: "Four radically different 9th-grade girls forge a bond within the walls of an all-girls convent school, embarking on a journey of friendship, self-discovery, and shared adventures that define their transformative school years.",
+        poster: "sisterhood.jpg",
+        trailer: "sisterhood.mp4"
+      },
+      "half-ca": {
+        title: "Half CA",
+        cast: "Ahsaas Channa, Gyanendra Tripathi, Anmol Kajani",
+        genre: "Drama",
+        desc: "Two CA Aspirants from two different ends of the spectrum of the course, Archie and Niraj embark on the journey of one of the toughest courses and face the obstacles it has to offer.",
+        poster: "half ca.jpg",
+        trailer: "half ca.mp4"
+      },
+      "Crushed": {
+        title: "Crushed",
+        cast: "Aayush Gaur, Nishaad Javeri, Aadhya Anand",
+        genre: "Drama, Romance, Comedy",
+        desc: "As they shape their future and evolve as individuals, immerse themselves in an upcoming inter school fest and prepare for their 10th board exams.",
+        poster: "crushed.jpg",
+        trailer: "crushed.mp4"
+      },
+      "darbar": {
+        title: "Darbar",
+        cast: "Rajinikanth, Nayanthara, Nivetha Thomas",
+        genre: "Drama, Action, Thriller",
+        desc: "A police officer is on a chase to hunt down a dreaded gangster to fulfill his own secret agenda.",
+        poster: "darbar.jpg",
+        trailer: "darbar.mp4"
+      },
+      "pushpa": {
+        title: "Pushpa",
+        cast: "Allu Arjun, Fahadh Faasil, Rashmika Mandanna",
+        genre: "Drama, Action, Thriller, Crime, Gangster",
+        desc: "A labourer rises through the ranks of a red sandalwood smuggling syndicate, making some powerful enemies in the process.",
+        poster: "pushpa.jpg",
+        trailer: "pushpa.mp4"
+      },
+      "jai-bhim": {
+        title: "Jai Bhim",
+        cast: "Suriya, Lijo Mol Jose, Manikandan K.",
+        genre: "Drama, Crime",
+        desc: "When a tribal man is arrested for a case of alleged theft, his wife turns to a human-rights lawyer to help bring justice.",
+        poster: "jai bhim.jpg",
+        trailer: "jai bhim.mp4"
+      },
+      "thank-you-doctor": {
+        title: "Thank You Doctor",
+        cast: "Mi Yang, Bai Yu, Meijuan Xi",
+        genre: "Drama",
+        desc: "A story that follows doctors of the newly-established EICU who rely on their medical expertise to save every patient. Overcoming differences, they pour their hearts and soul to preserving life.",
+        poster: "thank you doctor.jpg.jpg",
+        trailer: "thank.mp4"
+      },
+      "hunter": {
+        title: "Hunter",
+        cast: "Alex Cusack, Sam Reid, Yazeed Daher",
+        genre: "Drama",
+        desc: "When two high school teachers discover students are sharing explicit photos of their underage friends and peers online, the revelation has devastating consequences for the students and their families.",
+        poster: "hunter.jpg",
+        trailer: "hunter.mp4"
+      },
+      "the-hunting": {
+        title: "The Hunting",
+        cast: "Alex Cusack, Sam Reid, Yazeed Daher",
+        genre: "Drama",
+        desc: "When two high school teachers discover students are sharing explicit photos of their underage friends and peers online, the revelation has devastating consequences for the students and their families.",
+        poster: "the hunting.jpg",
+        trailer: "the hunting.mp4"
+      },
+      "hack-crimes-online": {
+        title: "Hack: Crimes Online",
+        cast: "Vipul Gupta, Riddhi Kumar, Akash Ayyar",
+        genre: "Thriller",
+        desc: "True stories of shocking incidents of cybercrime hacking social media accounts, blackmailing, launching ransomware attacks on large corporate companies, PUBG and much more.",
+        poster: "hack.jpg",
+        trailer: "hack.mp4"
+      },
+      "the": {
+        title: "The Monkey King2",
+        cast: "Aaron Kwok, Gong Li, Shaofeng Feng",
+        genre: "Action, Advanture, Fantacy",
+        desc: "When a travelling monk is stranded in a wasteland, The Monkey King must escort him across the land to retrieve sacred scriptures and protect him from an evil demon.",
+        poster: "n1.jpg",
+        trailer: "n1.mp4"
+      },
+      "sin-city": {
+        title: "Sin City: A Dame to Kill For",
+        cast: "Mickey Rourke, Jessica Alba, Josh Brolin",
+        genre: "Action, Crime, Thriller",
+        desc: "Some of Sin City's most hard-boiled citizens cross paths with a few of its more reviled inhabitants.",
+        poster: "n2.jpg",
+        trailer: "n2.mp4"
+      },
+      "ak-47": {
+        title: "AK-47",
+        cast: "Aditya, Sheetal Bavishi, Om Puri",
+        genre: "Action, Thriller",
+        desc: "Rudra Pratap Sharma comes from an aspiring Hindu 'Bramhin' family consisting of his dad, Dayashankar, a bank manager by profession, his mom Sharda and a much younger sister Gaithri.",
+        poster: "n3.jpg",
+        trailer: "ak 47.mp4"
+      },
+      "ip-man": {
+        title: "Ip Man: Kung Fu Master",
+        cast: "Yu-Hang To, Wanliruo Xin, Xiaohu Tong",
+        genre: "Action, Martial Art",
+        desc: "During his time as a police captain in Foshan, Ip Man is targeted by a vengeful gangster just as the Japanese army invades the region.",
+        poster: "n4.jpg",
+        trailer: "n4.mp4"
+      },
+      "influencer": {
+        title: "Influencer",
+        cast: "Amyra Dastur, Satish Ray",
+        genre: "Short",
+        desc: "There are two different stories going behind and in front of the screen. Find out what happens now.",
+        poster: "n5.jpg",
+        trailer: "n5.mp4"
+      },
+      "white-shirt": {
+        title: "White Shirt",
+        cast: "Vaibhav Raj Gupta, Kritika Kamra, Kunal Kapoor",
+        genre: "Short, Drama",
+        desc: "There is trouble in the heaven for Aveek and Vani. Their relationship is falling apart and all that holds them together is one white shirt.",
+        poster: "n6.jpg",
+        trailer: "white shirt.mp4"
+      },
+      "yatri": {
+        title: "Yatri Kripya Dhyan De",
+        cast: "Shweta Basu Prasad, Shaheer Sheikh, Pankaj Avadhesh Shukla",
+        genre: "Short, Mystry",
+        desc: "The movie depicts the journey of two strangers whose paths intersect on a silent road, leading to some tense twists and turns.",
+        poster: "n7.jpg",
+        trailer: "n7.mp4"
+      },
+      "capital": {
+        title: "Capital A, Small A",
+        cast: "Zaina Ali, Revathi Pillai, Darsheel Safary",
+        genre: "Short, Romance",
+        desc: "Aanshi wants to attend the Farewell Dance with her boyfriend but love was hard to come by for her. She finally finds love in Aadi, but his insecurities soon ruin their relationship. Will Aanshi have to end school on a bad note?",
+        poster: "n8.jpg",
+        trailer: "n8.mp4"
+      },
+        "iron-man": {
+        title: "Iron man",
+        cast: "Robert Downey Jr, Gwyneth paltrow",
+        genre: "Action, Sci-Fi",
+        desc: "A billionaire genius, Tony Stark, builds a high-tech suit of armor to escape captivity and becomes the hero Iron Man.",
+        poster: "ironman.jpg",
+        trailer: "Iron Man (2008) Official Trailer. __ Marvel Studios India Hindi(720P_HD).mp4"
+      },
+      "iron-man2": {
+        title: "Iron man2",
+        cast: "Robert Downey Jr, Gwyneth paltrow",
+        genre: "Action, Sci-Fi",
+        desc: "Tony Stark faces government pressure, a vengeful enemy, and his own declining health while refining his role as **Iron Man**.",
+        poster: "iron man2.jpg",
+        trailer: "Iron Man 2 (2010) Official Trailer. __ Marvel Studios India Hindi(720P_HD).mp4"
+      },
+      "thor": {
+        title: "Thor",
+        cast: "Chris Hemsworth, Natalie Portman, Tom Hiddleston",
+        genre: "Action, Sci-Fi, Superhero",
+        desc: "The arrogant Norse god **Thor** is banished to Earth, where he learns humility and true heroism before reclaiming his power.",
+        poster: "thor.jpg",
+        trailer: "Iron Man 2 (2010) Official Trailer. __ Marvel Studios India Hindi(720P_HD).mp4"
+      },
+      "Captain-America:The-First-Avenger": {
+        title: "Captain America: The First Avenger",
+        cast: "Samuel L. Jackson, Chris Evans, Hayley Atwell",
+        genre: "Action, Sci-Fi, Superhero",
+        desc: "A frail but brave Steve Rogers becomes the super-soldier **Captain America** to fight Hydra and its leader Red Skull during World War II.",
+        poster: "Captain-America-The-First-Avenger.jpg",
+        trailer: "Iron Man 2 (2010) Official Trailer. __ Marvel Studios India Hindi(720P_HD).mp4"
+      },
+      "the-avengers": {
+        title: "The Avengers",
+        cast: "Robert Downey Jr, Chris Hemsworth, Mark Ruffalo,Scarlett Johansson",
+        genre: "Action, Superhero, Adventure",
+        desc: "Earth's mightiest heroes unite to save the world.",
+        poster: "the avengers.jpg",
+        trailer: "the avengers.mp4"
+      },
+      "thor-the-dark-world": {
+        title: "Thor The Dark World",
+        cast: "Chris Hemsworth, Natalie Portman, Tom Hiddleston",
+        genre: "Action, Superhero",
+        desc: "Thor teams up with Loki to stop the Dark Elf Malekith from plunging the universe into eternal darkness with the Aether.",
+        poster: "Thor- The Dark World.jpg",
+        trailer: "Thor _ The Dark World _ Official Trailer HD (Hindi Version)(1080P_HD).mp4"
+      },
+      "Captain-America:The-Winter-Soldier": {
+        title: "Captain America: The Winter Soldier",
+        cast: "Chris Evans, Scarlett Johansson, Anthony Mackie, Cobie Smulders",
+        genre: "Action, Superhero",
+        desc: "Captain America teams up with Black Widow and Falcon to expose a conspiracy within S.H.I.E.L.D. while battling the mysterious Winter Soldier.",
+        poster: "Captain-America-The-Winter-Soldier.jpg",
+        trailer: "Captain America_ The Winter Soldier _ Official Hindi Trailer _ Releasing 4th April - Marvel India(1080P_HD).mp4"
+      },
+      "Guardians-of-the-Galaxy": {
+        title: "Guardians of the Galaxy",
+        cast: "Chris Pratt, Zoe Saldaña, Karen Gillan, Dave Bautista",
+        genre: "Action, Superhero",
+        desc: "A ragtag group of misfits—including Star-Lord, Gamora, Drax, Rocket, and Groot—band together to stop Ronan the Accuser from using a powerful Infinity Stone.",
+        poster: "guardian.jpg",
+        trailer: "Marvel_s Guardians Of The Galaxy _ Official Trailer Hindi _ In Cinemas 8th Aug_ 2014 - Marvel India(1080P_HD).mp4"
+      },
+      "avengers-ultron": {
+        title: "Avengers: Age of Ultron",
+        cast: "Robert Downey Jr, Chris Hemsworth, Mark Ruffalo",
+        genre: "Action, Adventure",
+        desc: "The Avengers fight Ultron, an AI bent on destroying humanity.",
+        poster: "avengers age of ultron.jpg",
+        trailer: "Marvel_s Avengers_ Age of Ultron Trailer 3 (Hindi) _ Releasing 24 April 2015(1080P_HD).mp4"
+      },
+      "Captain-America:Civil-War": {
+        title: "Captain America: The Winter Soldier",
+        cast: "Chris Evans, Scarlett Johansson, Anthony Mackie, Elizabeth Olsen, Robert Downey Jr.",
+        genre: "Action, Superhero",
+        desc: "The Avengers split into opposing factions led by **Iron Man** and **Captain America** after political oversight and personal conflicts drive them into a devastating battle.",
+        poster: "cw.jpg",
+        trailer: "Captain America_ Civil War _ Official Hindi Trailer _ In Cinemas May 6(1080P_HD).mp4"
+      },
+      "doctor-strange": {
+        title: "Doctor Strange",
+        cast: "Benedict Cumberbatch, Rachel McAdams, Tilda Swinton, Chiwetel Ejiofor",
+        genre: "Action, Superhero, Advanture",
+        desc: "An arrogant surgeon, **Stephen Strange**, learns the mystic arts after a life-changing accident and becomes the Sorcerer Supreme to protect the world from dark forces.",
+        poster: "ds.jpg",
+        trailer: "Marvel_s Doctor Strange - Official Trailer 2 _ HD(1080P_HD).mp4"
+      },
+      "Guardians-of-the-Galaxy-Vol.2": {
+        title: "Guardians of the Galaxy Vol. 2",
+        cast: "Chris Pratt, Zoe Saldaña, Karen Gillan, Dave Bautista",
+        genre: "Action, Superhero, Advanture",
+        desc: "The Guardians struggle to stay united as **Peter Quill** meets his celestial father Ego, uncovering dangerous truths that threaten the galaxy.",
+        poster: "gg2.jpg",
+        trailer: "the avengers.mp4"
+      },
+      "Spider-Man:Homecoming": {
+        title: "Spider-Man: Homecoming",
+        cast: "Tom Holland, Zendaya, Laura Harrier, Robert Downey Jr., Marisa Tomei",
+        genre: "Action, Superhero, Advanture",
+        desc: "Eager to prove himself a true Avenger, **Peter Parker** balances high school life with battling the arms dealer Vulture as **Spider-Man**.",
+        poster: "sh.jpg",
+        trailer: "SPIDER-MAN_ HOMECOMING Official Trailer Hindi(1080P_HD).mp4"
+      },
+      "thor-ragnarok": {
+        title: "Thor Ragnarok",
+        cast: "Chris Hemsworth, Natalie Portman, Tom Hiddleston",
+        genre: "Action, Superhero",
+        desc: "Thor must escape the gladiator planet Sakaar, reunite with Hulk and Loki, and stop Hela from bringing about Ragnarok and the fall of Asgard.",
+        poster: "tr.jpg",
+        trailer: "Thor_ Ragnarok _ Official Hindi Trailer _ In Cinemas November 3(720P_HD).mp4"
+      },
+      "black-panther": {
+        title: "Black Panther",
+        cast: "Chadwick Boseman, Michael B. Jordan, Martin Freeman,Letitia Wright",
+        genre: "Action, Superhero",
+        desc: "T’Challa returns to Wakanda as king but must defend his throne and nation from the vengeful challenger **Killmonger**.",
+        poster: "bp.jpg",
+        trailer: "Black Panther _ Official Hindi Trailer _ In cinemas February 16(1080P_HD).mp4"
+      },
+      "avengers-infinity-war": {
+        title: "Avengers: Infinity War",
+        cast: "Robert Downey Jr, Chris Hemsworth, Josh Brolin",
+        genre: "Action, Sci-Fi",
+        desc: "The Avengers must stop Thanos from collecting all Infinity Stones.",
+        poster: "avengers infinity war.jpg",
+        trailer: "avengers infinity war trailer.mp4"
+      },
+      "antman-and-wasp": {
+        title: "Ant-Man & Wasp",
+        cast: "Paul Rudd, Evangeline Lilly",
+        genre: "Action, Sci-Fi",
+        desc: "Scott Lang teams up with Hope van Dyne as the new **Wasp** to rescue Janet van Dyne from the quantum realm while evading powerful new enemies.",
+        poster: "aw.jpg",
+        trailer: "Ant-Man and the Wasp _ Official Hindi Trailer _ In Cinemas July 13(1080P_HD).mp4"
+      },
+      "captain-marvel": {
+        title: "Captain Marvel",
+        cast: "Brie Larson",
+        genre: "Action, Sci-Fi",
+        desc: "Carol Danvers becomes the powerful hero **Captain Marvel** as she uncovers her true past and joins the fight in the Kree–Skrull war.",
+        poster: "cm.jpg",
+        trailer: "Captain Marvel Official Trailer _ Hindi _ In Cinemas March 8(1080P_HD).mp4"
+      },
+      "avengers-endgame": {
+        title: "Avengers: Endgame",
+        cast: "Robert Downey Jr, Chris Evans, Scarlett Johansson",
+        genre: "Action, Sci-Fi",
+        desc: "The Avengers assemble one final time to undo Thanos' snap.",
+        poster: "avengers endgame.jpg",
+        trailer: "Avengers_ Endgame  _ Official Trailer _ Hindi _ In Cinemas April 26.mp4"
+      },
+      "spiderman-far-from-home": {
+        title: "Spider-Man: Far From Home",
+        cast: "Tom Holland, Zendaya, Marisa Tomei",
+        genre: "Action, Superhero, Advanture",
+        desc: "On a school trip to Europe, **Peter Parker** faces new threats when the mysterious **Mysterio** manipulates him after Iron Man’s death.",
+        poster: "smf.jpg",
+        trailer: "SPIDER-MAN_ FAR FROM HOME - Official Trailer _ Hindi _ In Cinemas July 5(1080P_HD).mp4"
+      }
+    };
+
+    // Get movie id from URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const movieId = urlParams.get("id");
+
+    // Load movie details
+    if (movies[movieId]) {
+      const m = movies[movieId];
+      document.getElementById("poster").src = m.poster;
+      document.getElementById("title").textContent = m.title;
+      document.getElementById("cast").textContent = "Cast: " + m.cast;
+      document.getElementById("genre").textContent = "Genre: " + m.genre;
+      document.getElementById("desc").textContent = m.desc;
+      document.getElementById("trailer").src = m.trailer;
+      
+    } else {
+      document.querySelector(".info").innerHTML = "<h2>Movie Not Found</h2>";
+    }
+  </script>
+</body>
+</html>

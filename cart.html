@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart - WorldCart</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); /* Dark blue-black gradient */
+      color: #fff;
+    }
+
+    .container {
+      display: flex;
+      width: 90%;
+      max-width: 1000px;
+      background: rgba(20, 20, 20, 0.7);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+      overflow: hidden;
+      animation: fadeIn 1s ease-in-out;
+      flex-wrap: wrap;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Left: Cart Items */
+    .left {
+      flex: 2;
+      background: rgba(255,255,255,0.1);
+      padding: 30px;
+    }
+    .left h2 {
+      margin-bottom: 20px;
+      font-size: 28px;
+      color: #00d2ff; /* neon blue */
+    }
+
+    .cart-item {
+      display: flex;
+      align-items: center;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid #00d2ff;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 15px;
+      transition: 0.3s;
+    }
+    .cart-item:hover {
+      background: rgba(0, 210, 255, 0.1);
+      transform: scale(1.02);
+    }
+    .cart-item img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-right: 15px;
+    }
+    .item-details {
+      flex: 1;
+    }
+    .item-details h4 {
+      margin: 0 0 8px;
+      color: #fff;
+    }
+    .item-details p {
+      margin: 4px 0;
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    .quantity-control {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .quantity-control button {
+      padding: 5px 10px;
+      border: none;
+      background: #00d2ff;
+      color: #111;
+      font-size: 14px;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .quantity-control button:hover {
+      background: #00aaff;
+    }
+    .quantity-control span {
+      font-size: 14px;
+      font-weight: bold;
+      color: #fff;
+      min-width: 20px;
+      text-align: center;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #00ff88; /* neon green price */
+      font-size: 16px;
+    }
+
+    /* Right: Summary */
+    .right {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 30px;
+      border-left: 1px solid #00d2ff;
+    }
+    .right h3 {
+      margin-bottom: 15px;
+      font-size: 22px;
+      color: #00ff88;
+    }
+    .summary p {
+      display: flex;
+      justify-content: space-between;
+      margin: 8px 0;
+      font-size: 14px;
+      color: #eee;
+    }
+    .summary p.total {
+      font-weight: bold;
+      font-size: 16px;
+      color: #00d2ff;
+      border-top: 1px solid #00d2ff;
+      padding-top: 10px;
+    }
+    button.checkout {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(135deg, #00d2ff, #3a7bd5);
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 16px;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button.checkout:hover {
+      background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+      transform: scale(1.03);
+      box-shadow: 0 6px 16px rgba(0,210,255,0.6);
+    }
+
+    @media(max-width: 850px) {
+      .container {
+        flex-direction: column;
+      }
+      .right {
+        border-left: none;
+        border-top: 1px solid #00d2ff;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Left: Cart Items -->
+    <div class="left">
+      <h2>Your Cart 🛒</h2>
+
+      <div class="cart-item">
+        <img src="wireless headphone.jpg" alt="Item">
+        <div class="item-details">
+          <h4>Wireless Headphones</h4>
+          <p class="price">₹2,499</p>
+          <div class="quantity-control">
+            <button>-</button>
+            <span>1</span>
+            <button>+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="cart-item">
+        <img src="Fire-Boltt Brillia Pro Smart Watch.jpg" alt="Item">
+        <div class="item-details">
+          <h4>Smart Watch</h4>
+          <p class="price">₹7,998</p>
+          <div class="quantity-control">
+            <button>-</button>
+            <span>2</span>
+            <button>+</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right: Order Summary -->
+    <div class="right">
+      <h3>Order Summary</h3>
+      <div class="summary">
+        <p><span>Subtotal</span><span>₹10,497</span></p>
+        <p><span>Shipping</span><span>₹99</span></p>
+        <p><span>Discount</span><span>-₹500</span></p>
+        <p class="total"><span>Total</span><span>₹10,096</span></p>
+      </div>
+      <a href="proceed.html">
+      <button class="checkout">Proceed to Checkout</button>
+      </a>
+    </div>
+
+  </div>
+</body>
+</html>

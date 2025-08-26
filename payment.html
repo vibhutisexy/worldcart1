@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Options | WorldCart</title>
+  <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">World<span>Cart</span></div>
+    <nav>
+      <a href="welcome.html">Home</a>
+      <a href="#">Orders</a>
+      <a href="#">Cart</a>
+      <a href="#">Account</a>
+    </nav>
+  </header>
+
+  <!-- Payment Section -->
+  <div class="payment-container">
+    <h2>Select a Payment Method</h2>
+    <p>Choose your preferred payment option for this order.</p>
+
+    <form action="order-success.html" method="post">
+      <div class="payment-option">
+        <input type="radio" id="card" name="payment" value="card" required>
+        <label for="card">
+          💳 Credit / Debit Card <br>
+          <span>Add or use your saved cards</span>
+        </label>
+      </div>
+
+      <div class="payment-option">
+        <input type="radio" id="upi" name="payment" value="upi">
+        <label for="upi">
+          📱 UPI (Google Pay, PhonePe, Paytm, etc.)
+        </label>
+      </div>
+
+      <div class="payment-option">
+        <input type="radio" id="netbanking" name="payment" value="netbanking">
+        <label for="netbanking">
+          🏦 Net Banking <br>
+          <span>Select from major banks</span>
+        </label>
+      </div>
+
+      <div class="payment-option">
+        <input type="radio" id="cod" name="payment" value="cod">
+        <label for="cod">
+          💵 Cash on Delivery
+        </label>
+      </div>
+
+      <button type="submit" class="btn">Proceed to Pay</button>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 WorldCart | Secure Payments</p>
+  </footer>
+</body>
+</html>

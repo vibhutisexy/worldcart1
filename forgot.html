@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forgot Password - WorldCart</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    }
+
+    .container {
+      display: flex;
+      width: 90%;
+      max-width: 950px;
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(12px);
+      border-radius: 16px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+      overflow: hidden;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Left Side */
+    .left {
+      flex: 1;
+      background: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 0 3px 8px rgba(0,0,0,0.5);
+      padding: 30px;
+    }
+    .left h1 {
+      font-size: 34px;
+      max-width: 250px;
+      line-height: 1.3;
+    }
+
+    /* Right Form */
+    .right {
+      flex: 1;
+      background: rgba(255,255,255,0.95);
+      padding: 40px;
+      text-align: center;
+    }
+
+    .right h2 {
+      margin-bottom: 15px;
+      font-size: 28px;
+      color: #333;
+    }
+    .right p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .input-group {
+      margin-bottom: 18px;
+      text-align: left;
+    }
+    .input-group label {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 6px;
+      color: #444;
+    }
+    .input-group input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      transition: 0.3s;
+    }
+    .input-group input:focus {
+      border-color: #ff758c;
+      box-shadow: 0 0 8px rgba(255,117,140,0.4);
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 15px;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: linear-gradient(135deg, #ff7eb3, #ff758c);
+      transform: scale(1.03);
+      box-shadow: 0 6px 16px rgba(255,117,140,0.4);
+    }
+
+    .back-link {
+      margin-top: 18px;
+      font-size: 14px;
+    }
+    .back-link a {
+      color: #ff758c;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .back-link a:hover {
+      text-decoration: underline;
+    }
+
+    @media(max-width: 768px) {
+      .container {
+        flex-direction: column;
+        width: 95%;
+      }
+      .left {
+        min-height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Left Branding -->
+    <div class="left">
+      <h1>Reset Your Password 🔑</h1>
+    </div>
+
+    <!-- Right Form -->
+    <div class="right">
+      <h2>Forgot Password</h2>
+      <p>Enter your registered email address, and we’ll send you a link to reset your password.</p>
+      
+      <form>
+        <div class="input-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+
+        <button type="submit">Send Reset Link</button>
+      </form>
+
+      <div class="back-link">
+        Remember your password? <a href="sign in.html">Sign In</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

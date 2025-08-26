@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorldCart - Amazon Clone</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+    <div class="header-inner">
+        <div class="logo">World<span>Cart</span></div>
+        <div class="delivery">
+            <span class="muted">Deliver to</span>
+            <strong>India</strong>
+        </div>
+        <form class="search" role="search" aria-label="site" onsubmit="return false">
+            <label for="cat" class="sr">Category</label>
+            <select id="cat" aria-label="Category">
+                <option selected>All</option>
+                <option>Electronics</option>
+                <option>Fashion</option>
+                <option>Home</option>
+                <option>Beauty</option>
+            </select>
+            <label for="q" class="sr">Search</label>
+            <input id="q" type="search" placeholder="Search Items" />
+            <button aria-label="Search">🔍</button>
+        </form>
+        <div class="account">
+            <a href="sign in.html">Login</a>
+        </div>
+        <div class="returns">
+            <a href="returns.html">Returns & Orders</a>
+        </div>
+        <div class="cart">
+            <a href="cart.html">🛒Cart</a>
+        </div>
+    </div>
+</header>
+
+<!-- Secondary Nav -->
+<!-- <header class="header"> 
+    <nav class="nav">
+        <a style="color:cornflowerblue;" href="all.html">All</a>
+        <a href="https://www.mxplayer.in/">Mx Player</a>
+        <a href="Bestsellers.html">Best Sellers</a>
+        <a href="mobile.html">Mobiles</a>
+        <a href="today deals.html">Today Deals</a>
+        <a href="Electronics.html">Electronics</a>
+        <a href="fashion.html">Fashion</a>
+        <a href="home & kitchen.html">Home & Kitchen</a>
+        <a href="customer service.html">Customer</a>
+    </nav>
+</header>-->
+
+<header class="header">
+  <nav class="nav">
+    <!-- Hidden checkbox + label = hamburger -->
+    <input type="checkbox" id="menu-toggle" class="nav-toggle" />
+    <label for="menu-toggle" class="menu-icon" aria-label="Open Menu">☰</label>
+
+    <!-- Links container must be a sibling of #menu-toggle -->
+    <div class="menu">
+      <a style="color:cornflowerblue;" href="all.html">All</a>
+      <a href="https://www.mxplayer.in/">Mx Player</a>
+      <a href="Bestsellers.html">Best Sellers</a>
+      <a href="mobile.html">Mobiles</a>
+      <a href="today deals.html">Today Deals</a>
+      <a href="Electronics.html">Electronics</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="home & kitchen.html">Home & Kitchen</a>
+      <a href="customer service.html">Customer</a>
+    </div>
+  </nav>
+</header>
+
+
+<!-- Hero Banner -->
+<section class="hero">
+    <div class="hero-banner">
+        <div class="copy">Welcome to WorldCart – Shop the Best Deals!</div>
+    </div>
+</section>
+
+<!-- Today’s Deals Section -->
+<h2>Today’s Deals</h2>
+<section class="section">
+    <div class="grid">
+        <article class="card">
+            <div class="img"><img src="iphone16 pro max.jpg" alt="iPhone 15 Pro"></div>
+            <h3>Apple iPhone 16 Pro Max</h3>
+            <div class="stars">★★★★★ <span class="muted">(12,500)</span></div>
+            <div class="price">₹1,31,000</div>
+            <span class="badge new">New Launch</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="Samsung Galaxy S25 Ultra 5G.jpg" alt="Samsung Galaxy S24 Ultra"></div>
+            <h3>Samsung Galaxy S25 Ultra</h3>
+            <div class="stars">★★★★☆ <span class="muted">(9,320)</span></div>
+            <div class="price">₹85,000</div>
+            <span class="badge bestseller">Bestseller</span>
+            <div class="ship">FREE delivery by Tomorrow</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="oneplus 12.png" alt="OnePlus 12"></div>
+            <h3>OnePlus 12</h3>
+            <div class="stars">★★★★☆ <span class="muted">(7,845)</span></div>
+            <div class="price">₹64,997</div>
+            <span class="badge">Great Indian Festival</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <!-- Add more product cards here following the same structure -->
+    </div>
+</section>
+
+<!-- Footwear Section -->
+<h2>Footwear</h2>
+<section class="footwear-section">
+    <div class="grid">
+        <article class="card">
+            <div class="img"><img src="f1.jpg"></div>
+            <h3>Sports Shoes</h3>
+            <div class="stars">★★★★★ <span class="muted">(12,500)</span></div>
+            <div class="price">₹1,000</div>
+            <span class="badge new">New Launch</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="f2.webp"></div>
+            <h3>Sports Shoes</h3>
+            <div class="stars">★★★★☆ <span class="muted">(9,320)</span></div>
+            <div class="price">₹5,000</div>
+            <span class="badge bestseller">Bestseller</span>
+            <div class="ship">FREE delivery by Tomorrow</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="f3.jpg"></div>
+            <h3>Sports Shoes</h3>
+            <div class="stars">★★★★☆ <span class="muted">(7,845)</span></div>
+            <div class="price">₹997</div>
+            <span class="badge">Great Indian Festival</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <!-- Add more product cards here following the same structure -->
+    </div>
+</section>
+
+<!-- Kids Corner Section -->
+<h2>Kids Corner</h2>
+<section class="kids-section">
+    <div class="grid">
+        <!-- Add product cards similar to above -->
+         <article class="card">
+            <div class="img"><img src="robot.webp"></div>
+            <h3>Children Electric Robots</h3>
+            <div class="stars">★★★★★ <span class="muted">(12,500)</span></div>
+            <div class="price">₹1,000</div>
+            <span class="badge new">New Launch</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="truck.webp"></div>
+            <h3>Kids Truck</h3>
+            <div class="stars">★★★★☆ <span class="muted">(9,320)</span></div>
+            <div class="price">₹750</div>
+            <span class="badge bestseller">Bestseller</span>
+            <div class="ship">FREE delivery by Tomorrow</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="phone.jpeg"></div>
+            <h3>Kids Phones</h3>
+            <div class="stars">★★★★☆ <span class="muted">(7,845)</span></div>
+            <div class="price">₹300</div>
+            <span class="badge">Great Indian Festival</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- Beauty Section -->
+<h2>Shop Beauty</h2>
+<section class="beauty-section">
+    <div class="grid">
+        <!-- Add product cards similar to above -->
+         <article class="card">
+            <div class="img"><img src="b1.webp"></div>
+            <h3>Beauty Products</h3>
+            <div class="stars">★★★★★ <span class="muted">(12,500)</span></div>
+            <div class="price">₹600</div>
+            <span class="badge new">New Launch</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="b2.jpg"></div>
+            <h3>Beauty Products</h3>
+            <div class="stars">★★★★☆ <span class="muted">(9,320)</span></div>
+            <div class="price">₹800</div>
+            <span class="badge bestseller">Bestseller</span>
+            <div class="ship">FREE delivery by Tomorrow</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="b3.webp"></div>
+            <h3>Makeup And Beauty</h3>
+            <div class="stars">★★★★☆ <span class="muted">(7,845)</span></div>
+            <div class="price">₹799</div>
+            <span class="badge">Great Indian Festival</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- Home & Kitchen Section -->
+<h2>Home & Kitchen</h2>
+<section class="home-kitchen">
+    <div class="grid">
+        <!-- Add product cards similar to above -->
+         <article class="card">
+            <div class="img"><img src="h1.jpg"></div>
+            <h3>Home & Kitchen Products</h3>
+            <div class="stars">★★★★★ <span class="muted">(12,500)</span></div>
+            <div class="price">₹2,600</div>
+            <span class="badge new">New Launch</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="h2.jpg"></div>
+            <h3>Home & Kitchen Products</h3>
+            <div class="stars">★★★★☆ <span class="muted">(9,320)</span></div>
+            <div class="price">₹800</div>
+            <span class="badge bestseller">Bestseller</span>
+            <div class="ship">FREE delivery by Tomorrow</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="h3.jpg"></div>
+            <h3>Mixer</h3>
+            <div class="stars">★★★★☆ <span class="muted">(7,845)</span></div>
+            <div class="price">₹1,799</div>
+            <span class="badge">Great Indian Festival</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- Style Your Bedroom -->
+<h2>Style Your Bedroom</h2>
+<section class="bedroom-section">
+    <div class="grid">
+        <!-- Add product cards similar to above -->
+         <article class="card">
+            <div class="img"><img src="r1.jpeg"></div>
+            <h3>Bed Sheets</h3>
+            <div class="stars">★★★★★ <span class="muted">(12,500)</span></div>
+            <div class="price">₹600</div>
+            <span class="badge new">New Launch</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="r2.webp"></div>
+            <h3>Bedroom Furniture</h3>
+            <div class="stars">★★★★☆ <span class="muted">(9,320)</span></div>
+            <div class="price">₹8,000</div>
+            <span class="badge bestseller">Bestseller</span>
+            <div class="ship">FREE delivery by Tomorrow</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="r3.jpeg"></div>
+            <h3>Bedroom Set</h3>
+            <div class="stars">★★★★☆ <span class="muted">(7,845)</span></div>
+            <div class="price">₹11,799</div>
+            <span class="badge">Great Indian Festival</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- Shop for Bathroom -->
+<h2>Shop for Bathroom</h2>
+<section class="bathroom-section">
+    <div class="grid">
+        <!-- Add product cards similar to above -->
+         <article class="card">
+            <div class="img"><img src="ba1.jpg"></div>
+            <h3>Bethroom Accessories</h3>
+            <div class="stars">★★★★★ <span class="muted">(12,500)</span></div>
+            <div class="price">₹6,000</div>
+            <span class="badge new">New Launch</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="ba2.webp"></div>
+            <h3>Soap Dispenser</h3>
+            <div class="stars">★★★★☆ <span class="muted">(9,320)</span></div>
+            <div class="price">₹800</div>
+            <span class="badge bestseller">Bestseller</span>
+            <div class="ship">FREE delivery by Tomorrow</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="ba3.jpg"></div>
+            <h3>Bathroom Accessories</h3>
+            <div class="stars">★★★★☆ <span class="muted">(7,845)</span></div>
+            <div class="price">₹799</div>
+            <span class="badge">Great Indian Festival</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- Stay Sporty & Healthy -->
+<h2>Stay Sporty & Healthy</h2>
+<section class="sports-section">
+    <div class="grid">
+        <!-- Add product cards similar to above -->
+         <article class="card">
+            <div class="img"><img src="s1.jpg"></div>
+            <h3>Sports Nutrition</h3>
+            <div class="stars">★★★★★ <span class="muted">(12,500)</span></div>
+            <div class="price">₹600</div>
+            <span class="badge new">New Launch</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="s2.webp"></div>
+            <h3>Sports Nutrition</h3>
+            <div class="stars">★★★★☆ <span class="muted">(9,320)</span></div>
+            <div class="price">₹800</div>
+            <span class="badge bestseller">Bestseller</span>
+            <div class="ship">FREE delivery by Tomorrow</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="s3.webp"></div>
+            <h3>Sporst Nutrition</h3>
+            <div class="stars">★★★★☆ <span class="muted">(7,845)</span></div>
+            <div class="price">₹799</div>
+            <span class="badge">Great Indian Festival</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- Books Section -->
+<h2>Books</h2>
+<section class="books-section">
+    <div class="grid">
+        <!-- Add product cards similar to above -->
+         <article class="card">
+            <div class="img"><img src="book1.jpg"></div>
+            <h3>Life Success</h3>
+            <div class="stars">★★★★★ <span class="muted">(12,500)</span></div>
+            <div class="price">₹600</div>
+            <span class="badge new">New Launch</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="book2.jpg"></div>
+            <h3>The One</h3>
+            <div class="stars">★★★★☆ <span class="muted">(9,320)</span></div>
+            <div class="price">₹800</div>
+            <span class="badge bestseller">Bestseller</span>
+            <div class="ship">FREE delivery by Tomorrow</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img"><img src="book3.webp"></div>
+            <h3>One Line A Day</h3>
+            <div class="stars">★★★★☆ <span class="muted">(7,845)</span></div>
+            <div class="price">₹799</div>
+            <span class="badge">Great Indian Festival</span>
+            <div class="ship">FREE delivery</div>
+            <div class="cta">
+                <button class="btn">Add to Cart</button>
+                <button class="btn outline">Buy Now</button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- Customer Service Section -->
+<h2 style="padding:16px;">Customer Service</h2>
+<section class="customer-service">
+    <div class="service-col">
+        <h3>Help & Support</h3>
+        <a href="#">Your Orders</a>
+        <a href="#">Returns & Replacements</a>
+        <a href="#">Manage Your Account</a>
+        <a href="#">Track Package</a>
+    </div>
+    <div class="service-col">
+        <h3>Payments</h3>
+        <a href="#">Amazon Pay</a>
+        <a href="#">EMI Options</a>
+        <a href="#">Credit/Debit Cards</a>
+        <a href="#">Gift Cards</a>
+    </div>
+    <div class="service-col">
+        <h3>Shopping Guide</h3>
+        <a href="#">How to Shop</a>
+        <a href="#">Delivery Charges</a>
+        <a href="#">Prime Membership</a>
+        <a href="#">Subscribe & Save</a>
+    </div>
+    <div class="service-col">
+        <h3>Contact Us</h3>
+        <a href="#">Customer Care</a>
+        <a href="#">Chat with Us</a>
+        <a href="#">Report an Issue</a>
+        <a href="#">Feedback</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="foot-bottom">
+    © 2025 WorldCart - Created for Learning Purpose
+</footer>
+
+</body>
+</html>

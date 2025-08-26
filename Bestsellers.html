@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bestsellers</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">World<span>Cart</span></div>
+      <div class="delivery">
+        <span class="muted">Deliver to</span>
+        <strong>India</strong>
+      </div>
+      <form class="search" role="search" aria-label="site" onsubmit="return false">
+        <label for="cat" class="sr">Category</label>
+        <select id="cat" aria-label="Category">
+          <option selected>All</option>
+          <option>Electronics</option>
+          <option>Fashion</option>
+          <option>Home</option>
+          <option>Beauty</option>
+        </select>
+        <label for="q" class="sr">Search</label>
+        <input id="q" type="search" placeholder="Search Iteams" />
+        <button aria-label="Search">🔍</button>
+      </form>
+      <div class="account">
+        <a href="sign in.html">login</a>
+      </div>
+      <div class="returns">
+        <a href="returns.html">returns & order</a>
+      </div>
+      <div class="cart">
+        <a href="cart.html">🛒cart</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Secondary nav -->
+  <!-- <header class="header"> 
+    <nav class="nav">
+      <a style="color:cornflowerblue;" href="all.html">All</a>
+      <a href="https://www.mxplayer.in/?utm_source=perf_g&utm_medium=web&utm_campaign=Sem_brand_21732594131|165059303182|mx%20player&gad_source=1&gad_campaignid=21732594131&gbraid=0AAAAACj0yj8bhedNE3ObcD_n4y7HnEack&gclid=Cj0KCQjwzaXFBhDlARIsAFPv-u9GFreQ1WFiZBarreRlBd6NckPKkwpYCg2P89EJFuhb_IeIjvcm7S8aAkTPEALw_wcB">Mx Player</a>
+      <a href="Bestsellers.html">Best Sellers</a>
+      <a href="mobile.html">Mobiles</a>
+      <a href="today deals.html">Today Deals</a>
+      <a href="Electronics.html">Electronics</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="home & kitchen.html">Home & Kitchen</a>
+      <a href="customer service.html">Customer</a>
+    </nav>
+  </header>-->
+
+  <header class="header">
+  <nav class="nav">
+    <!-- Hidden checkbox + label = hamburger -->
+    <input type="checkbox" id="menu-toggle" class="nav-toggle" />
+    <label for="menu-toggle" class="menu-icon" aria-label="Open Menu">☰</label>
+
+    <!-- Links container must be a sibling of #menu-toggle -->
+    <div class="menu">
+      <a style="color:cornflowerblue;" href="all.html">All</a>
+      <a href="https://www.mxplayer.in/">Mx Player</a>
+      <a href="Bestsellers.html">Best Sellers</a>
+      <a href="mobile.html">Mobiles</a>
+      <a href="today deals.html">Today Deals</a>
+      <a href="Electronics.html">Electronics</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="home & kitchen.html">Home & Kitchen</a>
+      <a href="customer service.html">Customer</a>
+    </div>
+  </nav>
+</header>
+
+
+  <!-- Bestsellers Section -->
+<section class="bestsellers-section" aria-labelledby="best-title">
+  <h2 id="best-title">Bestsellers</h2>
+  <div class="grid">
+
+    <article class="card">
+      <div class="img">
+        <img src="PHILIPS TAT1150BK:94 Premium Wireless Earbuds with ANC, Quad Mic ENC, Up to 55 Hr Playtime,13mm Neodymium Drivers,Multipoint, ergonomically Designed,IPX5 Water Resistance,Fast Charging (Deep Black).jpg" alt="Wireless Earbuds Pro" />
+      </div>
+      <h3>PHILIPS TAT1150BK/94 Premium Wireless Earbuds with ANC, Quad Mic ENC, Up to 55 Hr Playtime,13mm Neodymium Drivers,Multipoint, ergonomically Designed,IPX5 Water Resistance,Fast Charging</h3>
+      <div class="stars">★★★★★ <span class="muted">(101)</span></div>
+      <div class="price"><span class="now">₹3,499</span> <span class="was">₹1,799</span></div>
+      <span class="badge">Bestseller #1</span>
+      <div class="ship">FREE delivery Today</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img">
+        <img src="The Sleep Company Stylux Premium Ergonomic Office Chair | Patented SmartGRID Technology | SpinePro Adjustable Lumbar Support for Desk Chair | Chair for Work, Home, Study | Enduring Design | Grey.jpg" alt="Office Chair" />
+      </div>
+      <h3>The Sleep Company Stylux Premium Ergonomic Office Chair | Patented SmartGRID Technology | SpinePro Adjustable Lumbar Support for Desk Chair | Chair for Work, Home, Study | Enduring Design | Grey</h3>
+      <div class="stars">★★★★☆ <span class="muted">(1,572)</span></div>
+      <div class="price"><span class="now">₹7,999</span> <span class="was">₹15,999</span></div>
+      <span class="badge">Bestseller #2</span>
+      <div class="ship">FREE delivery Tomorrow</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img">
+        <img src="amazon basics Aluminium - 8 Piece Non-Stick Cookware Set | 2-Way 3 Layer Non-Stick Coating | Pfoa Free | High Temperature Resistant Exterior Coating, Black.jpg" alt="Cookware Set" />
+      </div>
+      <h3><br>amazon basics Aluminium - 8 Piece Non-Stick Cookware Set | 2-Way 3 Layer Non-Stick Coating | Pfoa Free | High Temperature Resistant Exterior Coating, Black</h3>
+      <div class="stars">★★★★☆ <span class="muted">(52)</span></div>
+      <div class="price"><span class="now">₹2,965</span> <span class="was">₹3,499</span></div>
+      <span class="badge">Bestseller #3</span>
+      <div class="ship">FREE delivery</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img">
+        <img src="Tobfit Silicone Band for Fitbit Versa 2 Fitness Tracker, Soft Quick-Release Sport Strap for Fitbit Versa SE Fitness Tracker (Watch Not Included), Wristband with Metal Buckle for Men Women.jpg" alt="Fitness Band" />
+      </div>
+      <h3>Tobfit Silicone Band for Fitbit Versa 2 Fitness Tracker, Soft Quick-Release Sport Strap for Fitbit Versa SE Fitness Tracker (Watch Not Included), Wristband with Metal Buckle for Men Women</h3>
+      <div class="stars">★★★★☆ <span class="muted">(277)</span></div>
+      <div class="price"><span class="now">₹422</span> <span class="was">₹799</span></div>
+      <span class="badge">Bestseller #4</span>
+      <div class="ship">FREE delivery by Tomorrow</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+    
+        <article class="card">
+      <div class="img">
+        <img src="Continental Speciale Assorted Coffee Sachets - 96gm | Pack of 48 | Flavour Instant Coffee Powder | 2g Each - Hazelnut, Vanilla, Mocha, Caramel | Makes 48 Cups | Enjoy Hot or Cold.jpg" alt="Instant Coffee Pack" />
+      </div>
+      <h3>Continental Speciale Assorted Coffee Sachets - 96gm | Pack of 48 | Flavour Instant Coffee Powder | 2g Each - Hazelnut, Vanilla, Mocha, Caramel | Makes 48 Cups | Enjoy Hot or Cold</h3>
+      <div class="stars">★★★★★ <span class="muted">(33)</span></div>
+      <div class="price"><span class="now">₹199</span> <span class="was">₹699</span></div>
+      <span class="badge">Bestseller #5</span>
+      <div class="ship">FREE delivery Today</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img">
+        <img src="Gang's Laptop Bag | 22L | Backpack Bag, Anti Theft Backpack with USB Charging Port, Smart Backpack Waterproof 15.6 inch, Backpack bags for women,Travel Durable Backpack for Men:Women.jpg" alt="Waterproof Backpack" />
+      </div>
+      <h3>Gang's Laptop Bag | 22L | Backpack Bag, Anti Theft Backpack with USB Charging Port, Smart Backpack Waterproof 15.6 inch, Backpack bags for women,Travel Durable Backpack for Men/Women</h3>
+      <div class="stars">★★★★☆ <span class="muted">(4)</span></div>
+      <div class="price"><span class="now">₹3,999</span> <span class="was">₹4,799</span></div>
+      <span class="badge">Bestseller #6</span>
+      <div class="ship">FREE delivery Tomorrow</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img">
+        <img src="Pexpo Bravo ISI Certified Stainless Steel Water Bottle 1 LTR Hot & Cold Thermos Water Bottle | Insulated Water Bottle | Flask | Leakproof | Ideal for Home, Office, Gym, Outings - Military Green.jpg" alt="Water Bottle" />
+      </div>
+      <h3>Pexpo Bravo ISI Certified Stainless Steel Water Bottle 1 LTR Hot & Cold Thermos Water Bottle | Insulated Water Bottle | Flask | Leakproof | Ideal for Home, Office, Gym, Outings - Military Green</h3>
+      <div class="stars">★★★★★ <span class="muted">(1,296)</span></div>
+      <div class="price"><span class="now">₹749</span> <span class="was">₹999</span></div>
+      <span class="badge">Bestseller #7</span>
+      <div class="ship">FREE delivery</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img">
+        <img src="Lifelong ZenCharge 20000 mAh 22.5 W Compact Pocket Size Power Bank with 6 Input:Output Ports (Olive, Lithium Polymer, Fast Charging, Quick Charge 3.0 for Mobile, Earbuds,Speaker, Tablet).jpg" alt="Power Bank" />
+      </div>
+      <h3>Lifelong ZenCharge 20000 mAh 22.5 W Compact Pocket Size Power Bank with 6 Input/Output Ports (Olive, Lithium Polymer, Fast Charging, Quick Charge 3.0 for Mobile, Earbuds,Speaker, Tablet)</h3>
+      <div class="stars">★★★★☆ <span class="muted">(592)</span></div>
+      <div class="price"><span class="now">₹1,999</span> <span class="was">₹2,199</span></div>
+      <span class="badge">Bestseller #8</span>
+      <div class="ship">FREE 1-Day Delivery</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img">
+        <img src="Moral Story Books for Kids (Illustrated) - English Short Stories with Colourful Pictures - Bedtime Children Story Book - 3 Years to 6 Years Old Children - Read Aloud to Infants, Toddlers (Set of 10 Books).jpg" alt="Story Book Set" />
+      </div>
+      <h3>Moral Story Books for Kids (Illustrated) - English Short Stories with Colourful Pictures - Bedtime Children Story Book - 3 Years to 6 Years Old Children - Read Aloud to Infants, Toddlers (Set of 10 Books)</h3>
+      <div class="stars">★★★★★ <span class="muted">(3,859)</span></div>
+      <div class="price"><span class="now">₹216</span> <span class="was">₹1,299</span></div>
+      <span class="badge">Bestseller #9</span>
+      <div class="ship">FREE delivery this week</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img">
+        <img src="WiseLife TRUE Body Alignment Yoga Mat + Sleek Yoga Strap for Men and Women | Non-Slip Textured Extra Wide & Thick | Pro Balance TPE Exercise Mat For Home, Pilates, Gym & Fitness (6mm, Green).jpg" alt="Yoga Mat" />
+      </div>
+      <h3>WiseLife TRUE Body Alignment Yoga Mat + Sleek Yoga Strap for Men and Women | Non-Slip Textured Extra Wide & Thick | Pro Balance TPE Exercise Mat For Home, Pilates, Gym & Fitness (6mm, Green)</h3>
+      <div class="stars">★★★★☆ <span class="muted">(3,268)</span></div>
+      <div class="price"><span class="now">₹1,277</span> <span class="was">₹1,999</span></div>
+      <span class="badge">Bestseller #10</span>
+      <div class="ship">FREE delivery</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img">
+        <img src="Boldfit Running shoes for man anti slip sports shoes breathable men shoes soft sole gym shoes for men workout lightweight walking shoes for man mesh running shoes for men Sport shoes - 11, Black White.jpg" alt="Running Shoes" />
+      </div>
+      <h3>Boldfit Running shoes for man anti slip sports shoes breathable men shoes soft sole gym shoes for men workout lightweight walking shoes for man mesh running shoes for men Sport shoes - 11, Black White</h3>
+      <div class="stars">★★★★☆ <span class="muted">(338)</span></div>
+      <div class="price"><span class="now">₹1,499</span> <span class="was">₹3,499</span></div>
+      <span class="badge">Bestseller #11</span>
+      <div class="ship">FREE delivery by Tomorrow</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img">
+        <img src="Atomberg Zenova Mixer Grinder | Unique Coarse Mode for Silbatta-like Texture | Intelligent BLDC Motor | Safety Features | 4 Jars including Chopper | Hands-Free Operation (Sand Grey).jpg" alt="Mixer Grinder" />
+      </div>
+      <h3>Atomberg Zenova Mixer Grinder | Unique Coarse Mode for Silbatta-like Texture | Intelligent BLDC Motor | Safety Features | 4 Jars including Chopper | Hands-Free Operation (Sand Grey)</h3>
+      <div class="stars">★★★★★ <span class="muted">(1,743)</span></div>
+      <div class="price"><span class="now">₹6,799</span> <span class="was">₹9,499</span></div>
+      <span class="badge">Bestseller #12</span>
+      <div class="ship">FREE delivery in 2 Days</div>
+      <div class="cta">
+        <button class="btn">Add to Cart</button>
+        <button class="btn outline">Buy Now</button>
+      </div>
+    </article>
+
+  </div>
+</section>
+</body>
+</html>
